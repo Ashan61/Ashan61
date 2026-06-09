@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Ashan Jayasuriya — B.Sc. Undergraduate in ICT & Biological Sciences. Full-stack developer, machine learning enthusiast, and data-driven researcher.">
+    <meta name="keywords" content="Ashan Jayasuriya, Portfolio, Full-Stack Developer, Machine Learning, Data Science, Sri Lanka">
+    <meta name="author" content="Ashan Jayasuriya">
+    <title>Ashan Jayasuriya — Portfolio</title>
+
+    <!-- Google Fonts: Inter + Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons CDN (lightweight modern icon set) -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/bold/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/fill/style.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         STICKY NAVIGATION BAR
+    ═══════════════════════════════════════════════════════════════ -->
+    <header id="navbar" class="navbar">
+        <div class="container navbar__inner">
+            <!-- Logo / Name -->
+            <a href="#hero" class="navbar__logo">
+                <span class="navbar__logo-bracket">&lt;</span>Ashan<span class="navbar__logo-dot">.</span>J<span class="navbar__logo-bracket">/&gt;</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="navbar__nav" id="navMenu" aria-label="Main Navigation">
+                <ul class="navbar__list">
+                    <li><a href="#about" class="navbar__link">About</a></li>
+                    <li><a href="#skills" class="navbar__link">Skills</a></li>
+                    <li><a href="#projects" class="navbar__link">Projects</a></li>
+                    <li><a href="#experience" class="navbar__link">Experience</a></li>
+                    <li><a href="#contact" class="navbar__link navbar__link--cta">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Hamburger Menu Button (Mobile) -->
+            <button class="navbar__hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="navbar__hamburger-line"></span>
+                <span class="navbar__hamburger-line"></span>
+                <span class="navbar__hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ═══════════════════════════════════════════════════════════
+             HERO SECTION
+        ═══════════════════════════════════════════════════════════ -->
+        <section id="hero" class="hero">
+            <div class="container hero__inner">
+                <!-- Left Column — Text Content -->
+                <div class="hero__text reveal">
+                    <p class="hero__greeting">Hi, I'm</p>
+                    <h1 class="hero__name">Ashan Jayasuriya</h1>
+                    <p class="hero__tagline">B.Sc. Undergraduate | ICT &amp; Biological Sciences</p>
+                    <p class="hero__summary">
+                        Passionate about bridging technology and science through full-stack development,
+                        machine learning, and data-driven research.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="hero__actions">
+                        <a href="#projects" class="btn btn--primary" id="btn-view-projects">
+                            <i class="ph ph-rocket-launch"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn--secondary" id="btn-contact-me">
+                            <i class="ph ph-envelope-simple"></i> Contact Me
+                        </a>
+                    </div>
+
+                    <!-- Social Icons -->
+                    <div class="hero__socials">
+                        <a href="https://github.com/Ashan61" target="_blank" rel="noopener noreferrer" class="hero__social-link" aria-label="GitHub Profile">
+                            <i class="ph ph-github-logo"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/ashan-jayasuriya2000" target="_blank" rel="noopener noreferrer" class="hero__social-link" aria-label="LinkedIn Profile">
+                            <i class="ph ph-linkedin-logo"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column — Profile Image -->
+                <div class="hero__image-wrapper reveal reveal--delay-1">
+                    <div class="hero__image-blob">
+                        <img src="assets/profile.jpg" alt="Ashan Jayasuriya — Profile Photo" class="hero__image" id="hero-profile-img">
+                    </div>
+                    <!-- Decorative floating shapes -->
+                    <div class="hero__float hero__float--1"></div>
+                    <div class="hero__float hero__float--2"></div>
+                    <div class="hero__float hero__float--3"></div>
+                </div>
+            </div>
+
+            <!-- Decorative wave divider -->
+            <div class="hero__wave">
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,40 1440,60 L1440,120 L0,120 Z" fill="#f8f9fa"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════════
+             ABOUT & EDUCATION SECTION
+        ═══════════════════════════════════════════════════════════ -->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__eyebrow">Get To Know Me</span>
+                    <h2 class="section__title">About &amp; Education</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <!-- Location Badge -->
+                <div class="about__location reveal">
+                    <i class="ph ph-map-pin"></i>
+                    <span>Unakuruwa, Tangalle, Sri Lanka</span>
+                </div>
+
+                <!-- Education Timeline -->
+                <div class="timeline reveal">
+                    <!-- Timeline Item 1 — Undergraduate -->
+                    <div class="timeline__item">
+                        <div class="timeline__marker">
+                            <i class="ph-fill ph-graduation-cap"></i>
+                        </div>
+                        <div class="timeline__content">
+                            <span class="timeline__badge">Ongoing</span>
+                            <h3 class="timeline__title">B.Sc. (Biological Sciences) — Undergraduate</h3>
+                            <p class="timeline__institution">
+                                <i class="ph ph-buildings"></i>
+                                Faculty of Applied Science, Rajarata University of Sri Lanka
+                            </p>
+                            <p class="timeline__details">
+                                <strong>Subjects:</strong> Computer Science, Chemistry, Statistics.<br>
+                                Registered as <em>Apprentice Pharmacist</em> — Sri Lanka Medical Council.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 — GCE A/L -->
+                    <div class="timeline__item">
+                        <div class="timeline__marker">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <div class="timeline__content">
+                            <span class="timeline__badge timeline__badge--muted">2020</span>
+                            <h3 class="timeline__title">GCE Advanced Level (A/L)</h3>
+                            <p class="timeline__institution">
+                                <i class="ph ph-buildings"></i>
+                                H/Ruhunu Vijayaba College, Beliatta
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 — GCE O/L -->
+                    <div class="timeline__item">
+                        <div class="timeline__marker">
+                            <i class="ph-fill ph-certificate"></i>
+                        </div>
+                        <div class="timeline__content">
+                            <span class="timeline__badge timeline__badge--muted">2016</span>
+                            <h3 class="timeline__title">GCE Ordinary Level (O/L)</h3>
+                            <p class="timeline__institution">
+                                <i class="ph ph-buildings"></i>
+                                H/Ruhunu Vijayaba College, Beliatta
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════════
+             SKILLS SECTION
+        ═══════════════════════════════════════════════════════════ -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__eyebrow">What I Do</span>
+                    <h2 class="section__title">Core Skills &amp; Technologies</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="skills__grid">
+                    <!-- Skill Card 1: Computing & ICT -->
+                    <div class="skill-card reveal" id="skill-computing">
+                        <div class="skill-card__icon-wrapper skill-card__icon-wrapper--blue">
+                            <i class="ph ph-code"></i>
+                        </div>
+                        <h3 class="skill-card__title">Computing &amp; ICT</h3>
+                        <div class="skill-card__tags">
+                            <span class="tag">C</span>
+                            <span class="tag">C++</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">DBMS</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">Software Eng.</span>
+                            <span class="tag">DSA</span>
+                            <span class="tag">Machine Learning</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 2: Statistics & Data Science -->
+                    <div class="skill-card reveal reveal--delay-1" id="skill-statistics">
+                        <div class="skill-card__icon-wrapper skill-card__icon-wrapper--teal">
+                            <i class="ph ph-chart-line-up"></i>
+                        </div>
+                        <h3 class="skill-card__title">Statistics &amp; Data Science</h3>
+                        <div class="skill-card__tags">
+                            <span class="tag">R</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Neural Networks</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Probability</span>
+                            <span class="tag">Regression Analysis</span>
+                            <span class="tag">Statistical Learning</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 3: Chemistry & Biology -->
+                    <div class="skill-card reveal reveal--delay-2" id="skill-chemistry">
+                        <div class="skill-card__icon-wrapper skill-card__icon-wrapper--green">
+                            <i class="ph ph-flask"></i>
+                        </div>
+                        <h3 class="skill-card__title">Chemistry &amp; Biology</h3>
+                        <div class="skill-card__tags">
+                            <span class="tag">Organic Chemistry</span>
+                            <span class="tag">Inorganic Chemistry</span>
+                            <span class="tag">Lab Experience (90+ Exp.)</span>
+                            <span class="tag">Healthcare</span>
+                            <span class="tag">Apprentice Pharmacist</span>
+                        </div>
+                    </div>
+
+                    <!-- Skill Card 4: Soft Skills -->
+                    <div class="skill-card reveal reveal--delay-3" id="skill-soft">
+                        <div class="skill-card__icon-wrapper skill-card__icon-wrapper--purple">
+                            <i class="ph ph-users-three"></i>
+                        </div>
+                        <h3 class="skill-card__title">Soft Skills</h3>
+                        <div class="skill-card__tags">
+                            <span class="tag">Time Management</span>
+                            <span class="tag">Leadership</span>
+                            <span class="tag">Teamwork</span>
+                            <span class="tag">Communication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════════
+             PROJECTS SECTION
+        ═══════════════════════════════════════════════════════════ -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__eyebrow">My Work</span>
+                    <h2 class="section__title">Featured Projects</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="projects__grid">
+                    <!-- Project Card 1: Route Master -->
+                    <article class="project-card reveal" id="project-routemaster">
+                        <div class="project-card__visual">
+                            <div class="project-card__icon-bg project-card__icon-bg--blue">
+                                <i class="ph ph-map-trifold"></i>
+                            </div>
+                            <span class="project-card__number">01</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">Route Master — Explore Sri Lanka's Heritage</h3>
+                            <p class="project-card__subtitle">Full-Stack Web Application &amp; Research Project</p>
+                            <p class="project-card__desc">
+                                Developed using React, Vite, Node.js, MySQL, and FastAPI. Integrated Machine Learning models
+                                for data-driven features and intelligent route optimization.
+                            </p>
+                            <div class="project-card__stack">
+                                <span class="tag tag--small">React</span>
+                                <span class="tag tag--small">Vite</span>
+                                <span class="tag tag--small">Node.js</span>
+                                <span class="tag tag--small">MySQL</span>
+                                <span class="tag tag--small">FastAPI</span>
+                                <span class="tag tag--small">ML</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2: CineSentiment -->
+                    <article class="project-card reveal reveal--delay-1" id="project-cinesentiment">
+                        <div class="project-card__visual">
+                            <div class="project-card__icon-bg project-card__icon-bg--teal">
+                                <i class="ph ph-brain"></i>
+                            </div>
+                            <span class="project-card__number">02</span>
+                        </div>
+                        <div class="project-card__body">
+                            <h3 class="project-card__title">CineSentiment — NLP &amp; Data Analysis</h3>
+                            <p class="project-card__subtitle">Machine Learning &amp; Data Science</p>
+                            <p class="project-card__desc">
+                                Designed a Multi-Kernel CNN for sentiment classification. Integrated Clustering and SVM algorithms.
+                                Executed statistical data preprocessing and matrix normalization to optimize recommender system performance.
+                            </p>
+                            <div class="project-card__stack">
+                                <span class="tag tag--small">Python</span>
+                                <span class="tag tag--small">CNN</span>
+                                <span class="tag tag--small">SVM</span>
+                                <span class="tag tag--small">NLP</span>
+                                <span class="tag tag--small">Clustering</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════════
+             EXPERIENCE & INVOLVEMENT SECTION
+        ═══════════════════════════════════════════════════════════ -->
+        <section id="experience" class="section experience">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__eyebrow">Where I've Been</span>
+                    <h2 class="section__title">Experience &amp; Involvement</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="experience__grid">
+                    <!-- Work Experience -->
+                    <div class="experience__col reveal">
+                        <h3 class="experience__col-title">
+                            <i class="ph ph-briefcase"></i> Work Experience
+                        </h3>
+
+                        <div class="exp-item">
+                            <div class="exp-item__icon">
+                                <i class="ph ph-first-aid-kit"></i>
+                            </div>
+                            <div class="exp-item__body">
+                                <h4 class="exp-item__title">Apprentice Pharmacist</h4>
+                                <p class="exp-item__place">Crystal Pharmacy (Pvt) Ltd, Galle</p>
+                            </div>
+                        </div>
+
+                        <div class="exp-item">
+                            <div class="exp-item__icon">
+                                <i class="ph ph-storefront"></i>
+                            </div>
+                            <div class="exp-item__body">
+                                <h4 class="exp-item__title">Cashier &amp; Sales Associate</h4>
+                                <p class="exp-item__place">Nawodhya Food City, Tangalle</p>
+                            </div>
+                        </div>
+
+                        <div class="exp-item">
+                            <div class="exp-item__icon">
+                                <i class="ph ph-laptop"></i>
+                            </div>
+                            <div class="exp-item__body">
+                                <h4 class="exp-item__title">Industry Exposure &amp; Technical Workshop</h4>
+                                <p class="exp-item__place">99x Sri Lanka (2025)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leadership & Clubs -->
+                    <div class="experience__col reveal reveal--delay-1">
+                        <h3 class="experience__col-title">
+                            <i class="ph ph-flag-banner"></i> Leadership &amp; Clubs
+                        </h3>
+
+                        <div class="club-pills">
+                            <div class="club-pill">
+                                <i class="ph ph-desktop-tower"></i>
+                                <span>Association of Rajarata ICT (ARICT)</span>
+                                <span class="club-pill__year">2023–2026</span>
+                            </div>
+                            <div class="club-pill">
+                                <i class="ph ph-path"></i>
+                                <span>Road to Right Club</span>
+                                <span class="club-pill__year">2025–2026</span>
+                            </div>
+                            <div class="club-pill">
+                                <i class="ph ph-dna"></i>
+                                <span>Young Biology Association</span>
+                                <span class="club-pill__year">2023–2026</span>
+                            </div>
+                            <div class="club-pill">
+                                <i class="ph ph-microphone-stage"></i>
+                                <span>Gavel Club</span>
+                                <span class="club-pill__year">2023–2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════════
+             CONTACT & FOOTER SECTION
+        ═══════════════════════════════════════════════════════════ -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="section__header reveal">
+                    <span class="section__eyebrow">Reach Out</span>
+                    <h2 class="section__title">Let's Connect</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="contact__grid reveal">
+                    <!-- Phone -->
+                    <a href="tel:+94710782354" class="contact-card" id="contact-phone">
+                        <div class="contact-card__icon">
+                            <i class="ph ph-phone"></i>
+                        </div>
+                        <h4 class="contact-card__label">Phone</h4>
+                        <p class="contact-card__value">071 078 2354</p>
+                    </a>
+
+                    <!-- Email -->
+                    <a href="mailto:ashan66jayasuriya@gmail.com" class="contact-card" id="contact-email">
+                        <div class="contact-card__icon">
+                            <i class="ph ph-envelope-simple"></i>
+                        </div>
+                        <h4 class="contact-card__label">Email</h4>
+                        <p class="contact-card__value">ashan66jayasuriya@gmail.com</p>
+                    </a>
+
+                    <!-- Location -->
+                    <div class="contact-card" id="contact-location">
+                        <div class="contact-card__icon">
+                            <i class="ph ph-map-pin"></i>
+                        </div>
+                        <h4 class="contact-card__label">Location</h4>
+                        <p class="contact-card__value">Tangalle, Sri Lanka</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         FOOTER
+    ═══════════════════════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p class="footer__copy">&copy; <span id="footerYear"></span> Ashan Jayasuriya. All rights reserved.</p>
+            <button class="footer__back-top" id="backToTop" aria-label="Back to top">
+                <i class="ph ph-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
